@@ -7,7 +7,7 @@
     exec="pointcloud_to_laserscan_node"
     name="pointcloud_to_laserscan">
 
-     <remap from="cloud_in" to="patchworkpp/nonground"/> <!--/velodyne_points -->
+     <remap from="cloud_in" to="patchworkpp/nonground"/> <!--/rslidar_points -->
     <remap from="scan" to="laser/scan"/>
 
 

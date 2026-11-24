@@ -1,6 +1,10 @@
 cmake_minimum_required(VERSION 3.5)
 project(pointcloud_to_laserscan)
 
+if(NOT CMAKE_BUILD_TYPE)
+  set(CMAKE_BUILD_TYPE Release)
+endif()
+
 find_package(ament_cmake_auto REQUIRED)
 ament_auto_find_build_dependencies()
 
