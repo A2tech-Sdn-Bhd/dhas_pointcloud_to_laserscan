@@ -214,7 +214,7 @@ This is the only launch file in the current package tree and the only data direc
 | `queue_size` | `10` |
 | `target_frame` | `laserscan` |
 | `transform_tolerance` | `0.01` |
-| `min_height` | `0.0` |
+| `min_height` | `-0.4` (was `0.0` until `1a900a8`, 2026-12-21) |
 | `max_height` | `10.0` |
 | `angle_min` | `-3.14159` |
 | `angle_max` | `3.14159` |
